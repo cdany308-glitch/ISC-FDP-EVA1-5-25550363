@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA1_5"/>
+        <attribute name="authors" value="acer"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 06:04:28 p. m."/>
+        <attribute name="created" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDgtMjc7MDU6NDY6NTMgcC4gbS47MjQxOA=="/>
+        <attribute name="edited" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDgtMjc7MDY6MDQ6MjggcC4gbS47MTsyNTIz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nombre" type="String" array="False" size=""/>
+            <assign variable="NOMBRE" expression="&quot;DANIEL AGUIRRE&quot;"/>
+            <output expression="nombre" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
